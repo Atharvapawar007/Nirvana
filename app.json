@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "Nirvana",
+    "slug": "Nirvana",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/yin-yang.png",
+    "scheme": "nirvana",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/yin-yang.png",
+        "backgroundImage": "./assets/images/yin-yang.png",
+        "monochromeImage": "./assets/images/yin-yang.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ],
+      "package": "com.sentinelprime07.Nirvana"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/yin-yang.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/yin-yang.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "expo-audio",
+      "expo-video"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "bfc588d4-6886-4265-a92d-2e3ce7408854"
+      }
+    }
+  }
+}
